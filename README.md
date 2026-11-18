@@ -27,6 +27,8 @@ on your Mac. Nothing is uploaded anywhere.
   answer beside its label, on its line, or one letter per box.
 - **"Rotate page 3, delete the blank pages and put our logo on the cover."** Rearrange, split and merge
   pages; add text, logos, stamps or a signature picture you give it; watermark; set the title and author.
+- **"Black out my account number before I send this."** Redaction removes the text from the file, not
+  just covers it, on scans too, and Claude checks it can't be found afterwards.
 - **"Turn these HEICs into JPEGs" · "Make this PDF small enough to email" · "Save each page as an image."**
   Conversions keep photos' dates, locations and colour.
 - **And it checks its own work.** Claude compares the file before and after to see exactly what changed,
@@ -42,7 +44,7 @@ on your Mac. Nothing is uploaded anywhere.
 - **Other agents:** `pantograph mcp` is a standard Model Context Protocol server, and the `pantograph`
   command does the same from scripts (Settings › Command line and AI agents installs it).
 
-The plugin teaches Claude when to use each of Pantograph's 29 tools and how to check the result; its
+The plugin teaches Claude when to use each of Pantograph's 30 tools and how to check the result; its
 [README](https://github.com/JimmysDev/Pantograph/blob/main/plugin/README.md) lists exactly what it runs.
 
 ## What you get
@@ -66,6 +68,8 @@ If you've used FastStone Image Viewer on Windows, Pantograph will feel familiar.
 **Sign PDFs.** Draw your signature with the mouse or trackpad, or import a picture of it, and Pantograph keeps it for next time. Drag it into place, resize it from a corner, and save. Any PDF app shows it.
 
 **Mark up PDFs.** Type text boxes in any font on your Mac, highlight, underline or strike through text, draw freehand, and add boxes, ovals, arrows and lines, from the toolbar above every PDF or with a single key. Right-click a page to add a signature, text or a shape right where you clicked. Drag to move, pull a handle to resize, double-click to retype. Letter spacing steps by 0.1 pt, for lining text up with the boxes on a form. Everything is saved as standard PDF annotations with their look and fonts embedded, so other PDF apps show it where you put it, rotated pages included, and Pantograph can edit it again later.
+
+**Redact PDFs.** Pick Redact (⇧R) and drag black boxes over names, numbers or anything else private, or right-click a word or line. When you save, what's under the boxes is removed from the file, not just covered, so it can't be copied, searched or recovered: pages with redactions are saved as pictures of themselves, with their other words still searchable. Save As keeps the original.
 
 **Split and make PDFs.** Export the page you're on, or any list like "3, 5–7", as a new PDF. Pick a few photos or scans and combine them into one PDF, a page each, in the order you choose.
 

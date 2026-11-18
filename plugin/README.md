@@ -15,6 +15,8 @@ Everything happens on your Mac; no file is uploaded anywhere.
 - Rotate, delete, move, duplicate and insert pages; split and merge; make a PDF from photos.
 - Add text, logos, stamps or a signature picture you supply; watermark every page; set the title,
   author and keywords; list and remove markup; flatten before sending.
+- Redact: black out names, account numbers or any text (scans too), removing it from the file rather
+  than just covering it, and confirm it can't be found afterwards.
 
 **Convert files** (skill: `convert-files`)
 - HEIC to JPEG (or PNG, TIFF), keeping date, location and colour; PDF pages to PNG or JPEG.
@@ -24,8 +26,8 @@ Everything happens on your Mac; no file is uploaded anywhere.
 - Compare before and after to see exactly what an edit changed, with the changes marked in red.
 - Zoom in on any part of a page with a ruler; read text back; list what's been added and whether it prints.
 
-Under the hood these are Pantograph's 29 tools (`form_fields`, `fill_form`, `find_text`, `find_boxes`,
-`add_text`, `add_image`, `pdf_pages`, `compare`, `render`, `compress`, `convert`, …). The skills tell Claude
+Under the hood these are Pantograph's 30 tools (`form_fields`, `fill_form`, `find_text`, `find_boxes`,
+`add_text`, `add_image`, `redact`, `pdf_pages`, `compare`, `render`, `compress`, `convert`, …). The skills tell Claude
 when to use them and how to check the result.
 
 ## Requirements
