@@ -59,7 +59,7 @@ If you've used FastStone Image Viewer on Windows, Pantograph will feel familiar.
 
 **Picks up where you left off.** Pantograph reopens the file, PDF page and window you had when it last quit.
 
-**Quick fixes.** Right-click a photo, or use the Image menu or a single key, to rotate, flip, crop (with a slider to straighten a tilted horizon while the crop stays level), resize, auto-enhance, and an Adjust panel with live preview for brightness, contrast, gamma, shadows, highlights, saturation, hue and warmth. Everything has undo, and Save keeps the original format and metadata. **Convert to JPEG** (⇧⌘J, or right-click) saves a JPEG copy of a HEIC or any other photo beside the original, at the same visual quality, keeping its date, location and colour.
+**Quick fixes.** Right-click a photo, or use the Image menu or a single key, to rotate, flip, crop (with a slider to straighten a tilted horizon while the crop stays level), resize, auto-enhance, and an Adjust panel with live preview for brightness, contrast, gamma, shadows, highlights, saturation, hue and warmth. Everything has undo, and Save keeps the original format and metadata. **Convert to JPEG** (⇧⌘J, or right-click) saves a JPEG copy of a HEIC or any other photo beside the original, at the same visual quality, keeping its date, location and colour. If you'd rather not keep both, a setting makes the JPEG replace the HEIC, which goes to the Trash.
 
 **Get Info** (⌘I) shows a photo's camera and exposure and lets you edit its title, caption, keywords, creator, copyright and date taken, or remove its location, without re-encoding the picture. For PDFs it edits the title, author, subject and keywords. For any file it shows and edits Finder's Where From, the address it was downloaded from.
 
