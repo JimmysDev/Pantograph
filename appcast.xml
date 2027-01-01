@@ -4,13 +4,13 @@
     <title>Pantograph</title>
     <link>https://github.com/JimmysDev/Pantograph</link>
     <item>
-      <title>Pantograph 1.2.6</title>
-      <pubDate>Tue, 29 Dec 2026 15:47:29 GMT</pubDate>
-      <sparkle:version>19</sparkle:version>
-      <sparkle:shortVersionString>1.2.6</sparkle:shortVersionString>
+      <title>Pantograph 1.2.7</title>
+      <pubDate>Fri, 01 Jan 2027 17:23:40 GMT</pubDate>
+      <sparkle:version>20</sparkle:version>
+      <sparkle:shortVersionString>1.2.7</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p><b>New</b></p><ul><li><b>Convert to JPEG can replace the HEIC.</b> Turn on &quot;Convert to JPEG replaces the original HEIC&quot; in Settings, and converting opens the new JPEG and moves the HEIC to the Trash, instead of leaving you with both. It&#x27;s off unless you turn it on, and only applies to HEIC photos: other originals are always kept.</li></ul><p>If you have Pantograph 1.1.3 or later, it will offer this update by itself (1.1.7 and later install it quietly when you quit). Otherwise, download Pantograph-1.2.6.dmg, open it and drag Pantograph to Applications. Requires macOS 13 or later; runs natively on Apple silicon and Intel. Signed and notarized by Apple.</p><p>Pantograph is free to download and use. © 2026 JimmysDev. All rights reserved.</p>]]></description>
-      <enclosure url="https://github.com/JimmysDev/Pantograph/releases/download/v1.2.6/Pantograph-1.2.6.dmg" length="6714621" type="application/octet-stream" sparkle:edSignature="gJfHwuv4/pKG4/5doCPqG98LBhStZzgrhzoQrl6nbjBNgdmmHPgKcMomNrh3d3nsoSjItECfgYK2s+1R3WGQBA=="/>
+      <description><![CDATA[<p><b>New</b></p><ul><li><b>A convert button on HEIC photos.</b> Turn on &quot;Show a convert button in the corner of HEIC photos&quot; in Settings, and moving the pointer to the bottom right of a HEIC brings up a button that converts it to JPEG in one click. It&#x27;s off unless you turn it on, and works together with the setting that replaces the HEIC.</li></ul><p>If you have Pantograph 1.1.3 or later, it will offer this update by itself (1.1.7 and later install it quietly when you quit). Otherwise, download Pantograph-1.2.7.dmg, open it and drag Pantograph to Applications. Requires macOS 13 or later; runs natively on Apple silicon and Intel. Signed and notarized by Apple.</p><p>Pantograph is free to download and use. © 2026 JimmysDev. All rights reserved.</p>]]></description>
+      <enclosure url="https://github.com/JimmysDev/Pantograph/releases/download/v1.2.7/Pantograph-1.2.7.dmg" length="6729469" type="application/octet-stream" sparkle:edSignature="d/HplJ7CO57shd/xDP0I90Zd3GMy81v9DJhzm3qzVD5fqyv4PYdPySLC7FUGUOjuVil3KWge9wuxRRcixp0qDA=="/>
     </item>
   </channel>
 </rss>
